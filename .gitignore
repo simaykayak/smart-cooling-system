@@ -1,0 +1,6 @@
+/main
+/cooling
+/cooling-quiet
+/main-quiet
+*.dSYM/
+/.vscode/
